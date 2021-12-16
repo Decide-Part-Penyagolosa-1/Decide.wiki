@@ -16,4 +16,5 @@
 * [repositorio de código](https://github.com/Decide-Part-Penyagolosa) 
 * [repositorio del equipo](https://github.com/Decide-Part-Penyagolosa-1) 
 * [sistema desplegado](------------------) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
+* [diario de equipo](https://github.com/Decide-Part-Penyagolosa-1/Decide/wiki/Diario-de-equipo) 
+* [documento del proyecto](https://github.com/Decide-Part-Penyagolosa-1/Decide/wiki/Documento-del-proyecto) 
