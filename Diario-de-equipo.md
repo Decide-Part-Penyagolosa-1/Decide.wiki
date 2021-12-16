@@ -1,4 +1,4 @@
-# Nombre del proyecto, por ejemplo: Decide-Part-Penyagolosa-1
+# Decide-Part-Penyagolosa-1
 * grupo 1
 * Curso escolar: 2021/2022
 * Asignatura: Evolución y gestión de la configuración
