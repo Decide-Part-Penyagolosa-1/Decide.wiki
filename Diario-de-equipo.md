@@ -10,11 +10,11 @@
 * [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
 
 # Resumen de total de reuniones empleadas en el equipo
-* Total de reuniones: TR
-* Total de reuniones presenciales: TRP
-* Total de reuniones virtuales: TRV
-* Total de tiempo empleado en reuniones presenciales: TTRP
-* Total de tiempo empleado en reuniones virtuales: TTRP
+* Total de reuniones: 3
+* Total de reuniones presenciales: 0
+* Total de reuniones virtuales: 3
+* Total de tiempo empleado en reuniones presenciales: 0
+* Total de tiempo empleado en reuniones virtuales: 3
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2021-01
