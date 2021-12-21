@@ -4,8 +4,8 @@
 * Asignatura: Evolución y gestión de la configuración
 ## Miembros del grupo 
 * [Gámez Larrad, Jesús](https://github.com/jesgamlar)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
+* [Rodríguez Gómez, Pablo](https://github.com/pakote13rg)
+* [Grande Romero, José Antonio](https://github.com/josgrarom)
 * [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
 * [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
 
