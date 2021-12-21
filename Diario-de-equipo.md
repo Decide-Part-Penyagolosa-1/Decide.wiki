@@ -12,7 +12,7 @@
 # Resumen de total de reuniones empleadas en el equipo
 * Total de reuniones: 2
 * Total de reuniones presenciales: 0
-* Total de reuniones virtuales: 3
+* Total de reuniones virtuales: 2
 * Total de tiempo empleado en reuniones presenciales: 0
 * Total de tiempo empleado en reuniones virtuales: 2
 
