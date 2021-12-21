@@ -1,13 +1,13 @@
 # Decide-Part-Penyagolosa-1
-* grupo 1
+* Grupo 1
 * Curso escolar: 2021/2022
 * Asignatura: Evolución y gestión de la configuración
 ## Miembros del grupo 
 * [Gámez Larrad, Jesús](https://github.com/jesgamlar)
 * [Rodríguez Gómez, Pablo](https://github.com/pakote13rg)
 * [Grande Romero, José Antonio](https://github.com/josgrarom)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
+* [Martín Avecilla, Mariano](https://github.com/marmarave)
+* [Marian Ștefan, Bogdan](https://github.com/bogdanstefan)
 
 # Resumen de total de reuniones empleadas en el equipo
 * Total de reuniones: 3
