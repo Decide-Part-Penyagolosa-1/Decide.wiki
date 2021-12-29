@@ -7,7 +7,7 @@
 * [Rodríguez Gómez, Pablo](https://github.com/pakote13rg)
 * [Grande Romero, José Antonio](https://github.com/josgrarom)
 * [Martín Avecilla, Mariano](https://github.com/marmarave)
-* [Marian Ștefan, Bogdan](https://github.com/bogdanstefan)
+* [Ștefan, Bogdan Marian](https://github.com/bogdanstefan)
 
 # Resumen de total de reuniones empleadas en el equipo
 * Total de reuniones: 2
