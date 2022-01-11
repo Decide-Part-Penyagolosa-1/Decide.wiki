@@ -1,24 +1,4 @@
-El documento del proyecto debe ser un documento que sintetice los aspectos del proyecto elegido para su desarrollo con respecto a los temas vistos en clases. 
-
-Debe tener claramente identificados los nombres y apellidos de cada componente, grupo al que pertenecen (1, 2, o 3 mañana o tarde), curso académico, nombre del proyecto (seguir la política de nombres). Use este [[modelo de portada]] para el documento del proyecto y alójelo en su repositorio o en una página del [wiki](https://1984.lsi.us.es/wiki-egc/) de la asignatura.  
-
-Debe ser un documento elaborado en formato [wiki]. 
-
-Debe ser un documento presentado de manera profesional guardando la forma en los estilos y contenidos y con el máximo nivel de rigor académico y profesional.
-
-Este curso se recomienda que el documento se aloje o bien en el [wiki de la asignatura](https://1984.lsi.us.es/wiki-egc/) o bien en el repositorio del proyecto usando para ello el lenguaje de [markdown](https://guides.github.com/features/mastering-markdown/) que ofrece github. 
-
-Tenga en cuenta los siguientes comentarios generales: 
-
-* Siempre diferencie claramente las secciones y subsecciones y para ello use etiquetas de encabezado como las que se disponen en los lenguajes tipo _markdown_
-
-# Apartados del documento 
-
-El documento del proyecto tendrá (al menos) que sintetizar los siguientes apartados:
-
 ### Indicadores del proyecto
-
-(_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
@@ -41,7 +21,7 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 * [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
 * [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
 
-## Resumen ejecutivo (800 palabras aproximadamente)
+## Resumen ejecutivo
 Nuestro trabajo como equipo ha consistido en mejorar el sistema de Decide proporcionado por la asignatura a través de incrementos funcionales en los módulos de autenticación y censo. 
 
 En primer lugar, describiremos superficialmente el proyecto base del que partimos. Decide es una plataforma de votos en la cual  determinados usuarios pueden acceder a diferentes votaciones siempre que se encuentren registrados en el censo correspondiente. Además de esto, cuenta con un administrador que es el usuario capaz de gestionar todo lo mencionado con anterioridad.
@@ -72,7 +52,7 @@ Para docker hemos usado docker-compose y para heroku lo hemos enlazado con una r
 En relación a los que nos hemos integrado, ellos detallarán sus incrementos en sus respectivos documentos, pero todos ellos tienen que ver con sus módulos elegidos y persiguiendo mejorar la aplicación de Decide para mejorar la experiencia de los usuarios.
 
 
-### Descripción del sistema (1.500 palabras aproximadamente)
+### Descripción del sistema
 En este apartado se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas.
 
 •	Autenticación por Google: Este componente ha sido diseñado para un usuario que posea una cuenta de Google y desee autenticarse en el sistema mediante esta sin la necesidad de tener registrado un usuario en la plataforma decide.
@@ -99,11 +79,7 @@ A continuación, se enumeran explícitamente cuáles han sido los cambios que se
 
 
 
-
-
-
-
-### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+### Visión global del proceso de desarrollo
 En este apartado se dará una visión general del proceso que ha seguido enlazando con las herramientas que ha utilizado. 
 
 Destacar también que el equipo estaba estructurado en tres subdivisiones distintas en la que cada uno se encargaba de un módulo diferente de la aplicación, siendo independientes entre ellos.
@@ -127,7 +103,7 @@ En cuanto al repositorio, tenemos un repositorio del proyecto global donde está
 La estructuración de ramas que hemos seguido ha sido la siguiente. En cada repositorio cada integrante tiene su rama con <uvus>-<modulo> que es donde se realiza su incremento, por otro lado, en el repositorio global tenemos una rama master, que es donde esta la versión completa del proyecto, una rama develop, donde realizamos cambios y cuando son revisados y no hay ningún error pasa a master, y una de deploy donde está la configuración del despliegue en heroku. 
 
 
-### Entorno de desarrollo (800 palabras aproximadamente)
+### Entorno de desarrollo
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
 
 ### Ejercicio de propuesta de cambio
