@@ -2,11 +2,11 @@
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Gámez Larrad, Jesús](https://github.com/jesgamlar) | 60 | 58 | 204 | 6 | 10 | Autentincación por github
-[Grande Romero, José Antonio](https://github.com/josgrarom) | 60 | 40 | 237 | 6 | 8 | Autenticación por google
+[Gámez Larrad, Jesús](https://github.com/jesgamlar) | 60 | 58 | 204 | 6 | 12 | Autentincación por github
+[Grande Romero, José Antonio](https://github.com/josgrarom) | 60 | 40 | 237 | 6 | 10 | Autenticación por google
 [Martín Avecilla, Mariano](https://github.com/marmarave) | 60 | 48 | 181 | 6 | 8 | Censo de votoación
-[Rodríguez Gómez, Pablo](https://github.com/pakote13rg) | 60 | 12 | 153 | 6 | 6 | Autenticación por microsoft
-**TOTAL** | 240  | 158 | 775 | 24 | 36 |
+[Rodríguez Gómez, Pablo](https://github.com/pakote13rg) | 60 | 12 | 153 | 6 | 7 | Autenticación por microsoft
+**TOTAL** | 240  | 158 | 775 | 24 | 37 |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
