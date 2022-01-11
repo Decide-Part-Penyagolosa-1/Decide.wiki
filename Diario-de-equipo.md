@@ -18,16 +18,19 @@
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2021-01
-(_usar el formato año-identificador para poner número al acta. En dicho identificador se recomienda usar un número incremental. La primera reunión deberá tener los acuerdos tomados para el "acta fundacional" según lo que se refleja en el enunciado del proyecto_)
-* Asistentes: A, B, C
+* Asistentes: Gámez Larrad, Jesús, Rodríguez Gómez, Pablo, Grande Romero, José Antonio, Martín Avecilla, Mariano, Ștefan, Bogdan Marian.
 * Acuerdos tomados:
-  * Acuerdo 2021-01-01: redacción del acuerdo
-  * ..
-  * Acuerdo 2021-01-NN: redacción del acuerdo
+  * Acuerdo 2021-02-01: Se decidió que funcionalidades van a tener el módulo.
+  * Acuerdo 2021-02-02: Se creó el repositorio de nuestro subgrupo haciendo un fork del repositorio global.
+  * Acuerdo 2021-02-03: Se realizó un reparto de la documentación inicial y configuración de git-hub.
 
 ## ACTA 2021-02
-* Asistentes: A, B, C
+* Asistentes: Gámez Larrad, Jesús, Rodríguez Gómez, Pablo, Grande Romero, José Antonio, Martín Avecilla, Mariano, Ștefan, Bogdan Marian.
 * Acuerdos tomados:
-  * Acuerdo 2021-02-01: redacción del acuerdo
-  * ..
-  * Acuerdo 2021-02-NN: redacción del acuerdo
+  * Acuerdo 2021-02-01: Se repartió las tareas para que cada persona tuviese claro que incremento tenía que hacer.
+  * Acuerdo 2021-02-02: Se dijo que cada persona estaría a cargo de hacer los tests respectivos a sus incrementos.
+
+## ACTA 2021-03
+* Asistentes: Gámez Larrad, Jesús, Rodríguez Gómez, Pablo, Grande Romero, José Antonio, Martín Avecilla, Mariano, Ștefan, Bogdan Marian.
+* Acuerdos tomados:
+  * Acuerdo 2021-02-02: Se hizo un reparto de la documentación del proyecto.
