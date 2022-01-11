@@ -26,7 +26,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Grande Romero, José Antonio](https://github.com/josgrarom) | 60 | 40 | 237 | 6 | 8 | Autenticación por google
 [Martín Avecilla, Mariano](https://github.com/marmarave) | 60 | 48 | 181 | 6 | 8 | Censo de votoación
 [Rodríguez Gómez, Pablo](https://github.com/pakote13rg) | 60 | 12 | 153 | 6 | 6 | Autenticación por microsoft
-**TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
+**TOTAL** | 240  | 158 | 775 | 24 | 36 |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
