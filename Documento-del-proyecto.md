@@ -72,7 +72,34 @@ En relación a los que nos hemos integrado, ellos detallarán sus incrementos en
 
 
 ### Descripción del sistema (1.500 palabras aproximadamente)
-se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
+En este apartado se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas.
+
+•	Autenticación por Google: Este componente ha sido diseñado para un usuario que posea una cuenta de Google y desee autenticarse en el sistema mediante esta sin la necesidad de tener registrado un usuario en la plataforma decide.
+Para esto, hemos utilizado el protocolo OAuth2 de Google, observando su documentación. Para realizar el incremento se ha usado la dependencia django-allauth. Esta dependencia hace que la construcción de la URL de request sea casi automática. Para la correcta realización de este incremento, se ha tenido que incluir en la página HTML de Votings de Booth, un botón de login y otro de logout de Google. Además, hemos tenido que añadir en la ventana de administrador de la página, en social applications, el Client ID y el secret ID para cuando se haga la petición. Para esto, se ha hecho uso de la plataforma Google Cloud Platform, en la cual un miembro del equipo ha tenido que iniciar sesión y crear una nueva “apliación” dentro de esta para obtener así el Client y el secret ID. Dentro de Google Cloud Platform, se especifica una pantalla de consentimiento, así como la URL de origen y de callback.
+
+
+•	Autenticación por Microsoft: Este componente ha sido diseñado para un usuario que posea una cuenta de Microsoft y desee autenticarse en el sistema mediante esta sin la necesidad de tener registrado un usuario en la plataforma decide.
+Para esto, hemos utilizado el protocolo OAuth2 de Microsoft, observando su documentación. Para realizar el incremento se ha usado la dependencia django-allauth. Esta dependencia hace que la construcción de la URL de request sea casi automática. Para la correcta realización de este incremento, se ha tenido que incluir en la página HTML de Votings de Booth, un botón de login y otro de logout de Microsoft. Además, hemos tenido que añadir en la ventana de administrador de la página, en social applications, el Client ID y el secret ID para cuando se haga la petición. Para esto, se ha hecho uso del portal Microsoft Azure, en la cual un miembro del equipo ha tenido que iniciar sesión y crear una nueva “aplicación” dentro de esta para obtener así el Client y el secret ID. Dentro del Azure Active Directory de Microsoft Azure, se especifica la URL de origen y de callback.
+
+
+Autenticación por Github:
+
+
+Exportación e importación de censos:
+
+Como se puede comprobar se ha hecho un ciclo funcional completo cumpliendo así con los estándares exigidos respecto a la funcionalidad de la aplicación.
+
+A continuación, se enumeran explícitamente cuáles han sido los cambios que se han desarrollado para el proyecto:
+1.	Autenticación por GitHub.
+2.	Autenticación por Microsoft
+3.	Autenticación por Google.
+4.	Exportación e importación de censos.
+
+
+
+
+
+
 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 En este apartado se dará una visión general del proceso que ha seguido enlazando con las herramientas que ha utilizado. 
