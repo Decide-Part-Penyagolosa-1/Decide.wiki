@@ -118,7 +118,7 @@ Tal como se nos ha indicado a lo largo de los cursos, trabajar con un proyecto q
 * Módulo de Authenticación
 En lo que se refiere al módulo en el que hemos trabajado, que se corresponde con la parte de autenticación en el sistema hemos realizado dos tipos de tareas distintas. Un censo de votación que e inicio de sesión con Github, Microsoft y Google. Lo único realmente complicado ha sido entender cómo integrar las librerías externas como allouth a la hora de hacer los inicios de sesión. Sin embargo, una vez que pudimos realizar el primer login, se pudo reutilizar el código para resto. 
 
-# Trabajo futuro
+### Trabajo futuro
 A continuación, vamos a proponer una posible que nos hemos planteado, pero no hemos podido implementar por cuestiones de tiempo:
 
 * Roles
