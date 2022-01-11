@@ -41,7 +41,35 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 * [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
 
 ## Resumen ejecutivo (800 palabras aproximadamente)
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
+Nuestro trabajo como equipo ha consistido en mejorar el sistema de Decide proporcionado por la asignatura a través de incrementos funcionales en los módulos de autenticación y censo. 
+
+En primer lugar, describiremos superficialmente el proyecto base del que partimos. Decide es una plataforma de votos en la cual  determinados usuarios pueden acceder a diferentes votaciones siempre que se encuentren registrados en el censo correspondiente. Además de esto, cuenta con un administrador que es el usuario capaz de gestionar todo lo mencionado con anterioridad.
+
+A continuación, vamos a proceder a describir nuestros incrementos funcionales, empezaremos por la parte de autenticación:
+
+-Autenticación mediante Github: Los usuarios tendrán la posibilidad de hacer login mediante su cuenta de Github, sin necesidad de estar registrados en el sistema.
+
+-Autenticación a través de Microsoft. Los usuarios podrán acceder al login mediante su cuenta de Microsoft, sin necesidad de estar registrados en el sistema.
+
+-Autenticación a través de Google: Los usuarios dispondrán de un acceso al sistema mediante su cuenta de Google, sin necesidad de estar registrados en el sistema.
+
+Por otra parte, vamos a proceder a describir nuestro otro incremento funcional relacionado con el módulo de censo:
+
+-Exportación. Permite exportar un censo generando un archivo en diferentes formatos como csv, xls, json, etc.
+
+-Importación. Permite importar un determinado censo siempre que siga un formato correcto. Acepta también diferentes tipos de archivo como la exportación.
+
+Nuestro objetivo con estos incrementos es crear un plataforma más robusta y que ofrezca más servicio a los usuarios para proporcionarles facilidades y accesibilidad a los usuarios del sistema. Con esto hemos conseguido una aplicación más llamativa y más funcional a la vista de los usuarios actuales y nuevos usuarios.
+
+Además de la implementación, nuestro equipo se ha encargado de realizar las pruebas de cada incremento. Las pruebas han sido de los siguientes tipos: unitarias, de modelo, de carga y de vistas. Para la implementación de vistas hemos usado Selenium, para poder simular el comportamiento del usuario en la interfaz gráfica.
+
+Asimismo, hemos usado otras herramientas que se detallarán más adelante, para la integración continua con los otros equipos hemos usado Github Actions y el análisis de la calidad del código(Codacy). Hemos automatizado esta herramienta para analizar automáticamente cada push hecho a nuestro repositorio, sea la rama que sea. Gracias a esto hemos podido saber en todo momento cuando podíamos hacer un merge con master y cuando no. Los merge los realizamos a través de pull request revisadas por otro miembro del equipo. Se ha usado GitHub para la gestión del código fuente, herramientas de la misma para la creación de Issues que se explicará más detalladamente. Para trabajar cada uno en local, cada integrante creó una rama con un nombre descriptivo respecto al usuario y módulo en el que estaba trabajando. Los cambios se subían a esta rama y se mergeaban con master posteriormente tras haber resuelto conflictos, pasado las builds de Github actions con las versiones de python 3.5 y 3.8 y haber superado el análisis de Codacy y que otro compañero  asignado como revisor revisase los cambios y funcionalidades nuevas aportadas.
+
+Finalmente, como estrategia de despliegue hemos usado docker y heroku en la integración con todos los grupos.
+Para docker hemos usado docker-compose y para heroku lo hemos enlazado con una rama predeterminada. Para el despliegue en local hemos usado python.
+
+En relación a los que nos hemos integrado, ellos detallarán sus incrementos en sus respectivos documentos, pero todos ellos tienen que ver con sus módulos elegidos y persiguiendo mejorar la aplicación de Decide para mejorar la experiencia de los usuarios.
+
 
 ### Descripción del sistema (1.500 palabras aproximadamente)
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
