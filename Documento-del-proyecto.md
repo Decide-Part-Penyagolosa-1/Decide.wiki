@@ -106,7 +106,7 @@ En este apartado se dará una visión general del proceso que ha seguido enlazan
 
 Destacar también que el equipo estaba estructurado en tres subdivisiones distintas en la que cada uno se encargaba de un módulo diferente de la aplicación, siendo independientes entre ellos.
 
-Gestión de las comunicaciones
+# Gestión de las comunicaciones
 
 La comunicación entre los miembros del equipo se ha realizado generalmente por WhatsApp . Se disponía de dos grupos diferentes: uno en el cuál estaban los desarrolladores de cada módulo únicamente, y otro grupo general en el cuál estaban todos los integrantes que componían el equipo general. A través de estos grupos se comentaban los problemas, dificultades o cualquier otro tipo de incidencia o información relevante y se acordaron reuniones periódicas que se realizaban a través de la plataforma Discord. En estas reuniones cuando era de integración intentábamos que estuvieran todos los miembros pero al ser tantas personas era difícil llegar a un acuerdo, por lo que mientras estuviesen representantes de cada subgrupos se podía realizar las reuniones de integración. Cuando estas reuniones eran solo de los desarrolladores de cada subdivisión por norma general estábamos todos siempre presentes. A su vez cada subdivisión mantenía su propio grupo de WhatsApp con todos los integrantes para organización.
 
@@ -115,6 +115,14 @@ Con esta forma de gestión de la comunicación, hemos trabajado bastante bien y 
 Es verdad que quizás WhatsApp es una herramienta poco profesional y no está enfocada a este tipo de trabajos. En un principio pensamos en usar Telegram que proporciona muchas más herramientas y facilidades para gestionar estos asuntos como hemos usado en las Jornadas ya que a través de esta plataforma se pueden realizar anuncios, encuestas, votaciones y en cierta manera esto es muy útil y cómo para equipos de gran calibre como podría ser el grupo completo, sin embargo, no todos los integrantes estaban tan familiarizados con esta plataforma por lo que finalmente decidimos usar WhatsApp.
 
 Para futuros trabajos quizás tengamos en cuenta desde un principio usar la alternativa de Telegram o buscar otro tipo de plataforma que nos proporcione más herramientas para facilitar la comunicación. 
+
+# Administración de trabajo
+
+Para la administración y reparto del trabajo se ha usado el servicio que ofrece GitHub para la gestión de proyectos. Se ha creado un proyecto por cada subgrupo y se ha estructurado todo el trabajo por hacer en tareas, asignándose a su respectivo proyecto he integrante que la debe hacer. Dichas tareas se colocaban en el panel de issues del equipo en distintos estados: to do, in progress o done según estaban sin empezar, en proceso o terminadas. También registramos problemas o incidencias asignándole un tag específico.
+
+En cuanto al repositorio, tenemos un repositorio del proyecto global donde están integrados todos los módulos de los grupos, y un repositorio por cada grupo donde se desarrolla cada incremento. 
+
+La estructuración de ramas que hemos seguido ha sido la siguiente. En cada repositorio cada integrante tiene su rama con <uvus>-<modulo> que es donde se realiza su incremento, por otro lado, en el repositorio global tenemos una rama master, que es donde esta la versión completa del proyecto, una rama develop, donde realizamos cambios y cuando son revisados y no hay ningún error pasa a master, y una de deploy donde está la configuración del despliegue en heroku. 
 
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
