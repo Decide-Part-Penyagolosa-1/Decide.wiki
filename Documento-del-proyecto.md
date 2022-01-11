@@ -107,7 +107,15 @@ La estructuración de ramas que hemos seguido ha sido la siguiente. En cada repo
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
 
 # Ejercicio de propuesta de cambio
-se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
+Inicio el repositorio con git clone "https://github.com/Decide-Part-Penyagolosa-1/Decide".
+Compruebo que estoy en la rama master con git checkout master
+Me creo una nueva rama para realizar la tarea a partir de master con git branch uvus-census
+Ahora para cambiar de rama a mi rama de trabajo hacemoos git checkout usus-census
+Ya podemos trabajar en local. Nos vamos a la parte de decide/census/admin.py  y en la parte de CensusAdmin(ImportExportModelAdmin) cambiamos la list_display y le ponemos los parámetros que queramos.
+Ahora hacemos un ./manage migrate y luego ./ runserver y comprobamos quee todo funciona correctamente.
+Después de esto, procedemos a subir los cambios a git con git add census/admin.py para no subir las migraciones y posteriormente git commit y rellenamos el formulario del commit.
+Para subir los cambios a remoto hacemos git push.
+Por último, hacemos una pull request desde mi rama a master y tras comprobar que no hay conflictos  que pasa el actions y que no hay bad smells de codacy realizamos el merge.
 
 # Conclusiones y trabajo futuro
 ### Conclusiones
