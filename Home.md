@@ -8,7 +8,7 @@
 | ------------- | ------------- |
 | [Gámez Larrad, Jesús](https://github.com/jesgamlar) | 10 |
 | [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | [1-10] |
-| [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | [1-10] |
+| [Martín Avecilla, Mariano](https://github.com/marmarave) | 10 |
 | [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | [1-10] |
 | [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | [1-10] |
 
