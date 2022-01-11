@@ -22,9 +22,10 @@ El documento del proyecto tendrá (al menos) que sintetizar los siguientes apart
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-[Apellidos, nombre](https://github.com/josgrarom) | 60 | HH | YY | 6 | 6 | Autenticación por google
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
+[Gámez Larrad, Jesús](https://github.com/jesgamlar) | 60 | 58 | 204 | 6 | 10 | Autentincación por github
+[Grande Romero, José Antonio](https://github.com/josgrarom) | 60 | 40 | 237 | 6 | 8 | Autenticación por google
+[Martín Avecilla, Mariano](https://github.com/marmarave) | 60 | 48 | 181 | 6 | 8 | Censo de votoación
+[Rodríguez Gómez, Pablo](https://github.com/pakote13rg) | 60 | 12 | 153 | 6 | 6 | Autenticación por microsoft
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
