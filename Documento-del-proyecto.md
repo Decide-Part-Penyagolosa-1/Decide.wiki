@@ -75,7 +75,20 @@ En relación a los que nos hemos integrado, ellos detallarán sus incrementos en
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
+En este apartado se dará una visión general del proceso que ha seguido enlazando con las herramientas que ha utilizado. 
+
+Destacar también que el equipo estaba estructurado en tres subdivisiones distintas en la que cada uno se encargaba de un módulo diferente de la aplicación, siendo independientes entre ellos.
+
+Gestión de las comunicaciones
+
+La comunicación entre los miembros del equipo se ha realizado generalmente por WhatsApp . Se disponía de dos grupos diferentes: uno en el cuál estaban los desarrolladores de cada módulo únicamente, y otro grupo general en el cuál estaban todos los integrantes que componían el equipo general. A través de estos grupos se comentaban los problemas, dificultades o cualquier otro tipo de incidencia o información relevante y se acordaron reuniones periódicas que se realizaban a través de la plataforma Discord. En estas reuniones cuando era de integración intentábamos que estuvieran todos los miembros pero al ser tantas personas era difícil llegar a un acuerdo, por lo que mientras estuviesen representantes de cada subgrupos se podía realizar las reuniones de integración. Cuando estas reuniones eran solo de los desarrolladores de cada subdivisión por norma general estábamos todos siempre presentes. A su vez cada subdivisión mantenía su propio grupo de WhatsApp con todos los integrantes para organización.
+
+Con esta forma de gestión de la comunicación, hemos trabajado bastante bien y se ha mantenido una buena comunicación en todo momento ya que cualquier integrante podía comunicarse o bien con su equipo de desarrollo a través de un grupo o con los desarrolladores de otro módulo a través del otro grupo en función de para quien fuese relevante la información.
+
+Es verdad que quizás WhatsApp es una herramienta poco profesional y no está enfocada a este tipo de trabajos. En un principio pensamos en usar Telegram que proporciona muchas más herramientas y facilidades para gestionar estos asuntos como hemos usado en las Jornadas ya que a través de esta plataforma se pueden realizar anuncios, encuestas, votaciones y en cierta manera esto es muy útil y cómo para equipos de gran calibre como podría ser el grupo completo, sin embargo, no todos los integrantes estaban tan familiarizados con esta plataforma por lo que finalmente decidimos usar WhatsApp.
+
+Para futuros trabajos quizás tengamos en cuenta desde un principio usar la alternativa de Telegram o buscar otro tipo de plataforma que nos proporcione más herramientas para facilitar la comunicación. 
+
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
