@@ -107,6 +107,8 @@ La estructuración de ramas que hemos seguido ha sido la siguiente. En cada repo
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
 
 # Ejercicio de propuesta de cambio
+Realice un cambie en la parte de administrador de censo para que el formato del archivo exportado o a importar tenga otros parámetros distintos a id,voting_id,voter_id
+
 Inicio el repositorio con git clone "https://github.com/Decide-Part-Penyagolosa-1/Decide".
 Compruebo que estoy en la rama master con git checkout master
 Me creo una nueva rama para realizar la tarea a partir de master con git branch uvus-census
