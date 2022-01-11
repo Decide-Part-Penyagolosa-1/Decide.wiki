@@ -7,7 +7,7 @@
 | Miembro | Implicación |
 | ------------- | ------------- |
 | [Gámez Larrad, Jesús](https://github.com/jesgamlar) | 10 |
-| [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | [1-10] |
+| [Grande Romero, José Antonio](https://github.com/josgrarom) | 10 |
 | [Martín Avecilla, Mariano](https://github.com/marmarave) | 10 |
 | [Rodríguez Gómez, Pablo](https://github.com/pakote13rg) | 10 |
 | [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | [1-10] |
