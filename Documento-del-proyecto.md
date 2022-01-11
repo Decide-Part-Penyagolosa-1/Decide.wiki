@@ -106,7 +106,7 @@ En este apartado se dará una visión general del proceso que ha seguido enlazan
 
 Destacar también que el equipo estaba estructurado en tres subdivisiones distintas en la que cada uno se encargaba de un módulo diferente de la aplicación, siendo independientes entre ellos.
 
-# Gestión de las comunicaciones
+## Gestión de las comunicaciones
 
 La comunicación entre los miembros del equipo se ha realizado generalmente por WhatsApp . Se disponía de dos grupos diferentes: uno en el cuál estaban los desarrolladores de cada módulo únicamente, y otro grupo general en el cuál estaban todos los integrantes que componían el equipo general. A través de estos grupos se comentaban los problemas, dificultades o cualquier otro tipo de incidencia o información relevante y se acordaron reuniones periódicas que se realizaban a través de la plataforma Discord. En estas reuniones cuando era de integración intentábamos que estuvieran todos los miembros pero al ser tantas personas era difícil llegar a un acuerdo, por lo que mientras estuviesen representantes de cada subgrupos se podía realizar las reuniones de integración. Cuando estas reuniones eran solo de los desarrolladores de cada subdivisión por norma general estábamos todos siempre presentes. A su vez cada subdivisión mantenía su propio grupo de WhatsApp con todos los integrantes para organización.
 
@@ -116,7 +116,7 @@ Es verdad que quizás WhatsApp es una herramienta poco profesional y no está en
 
 Para futuros trabajos quizás tengamos en cuenta desde un principio usar la alternativa de Telegram o buscar otro tipo de plataforma que nos proporcione más herramientas para facilitar la comunicación. 
 
-# Administración de trabajo
+## Administración de trabajo
 
 Para la administración y reparto del trabajo se ha usado el servicio que ofrece GitHub para la gestión de proyectos. Se ha creado un proyecto por cada subgrupo y se ha estructurado todo el trabajo por hacer en tareas, asignándose a su respectivo proyecto he integrante que la debe hacer. Dichas tareas se colocaban en el panel de issues del equipo en distintos estados: to do, in progress o done según estaban sin empezar, en proceso o terminadas. También registramos problemas o incidencias asignándole un tag específico.
 
