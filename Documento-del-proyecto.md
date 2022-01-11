@@ -104,7 +104,153 @@ La estructuración de ramas que hemos seguido ha sido la siguiente. En cada repo
 
 
 ### Entorno de desarrollo
-debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
+El entorno de desarrollo se ha instalado en una partición de Ubuntu Desktop 20.04. Se ha instalado la última versión de Python y se ha creado y accedido a un entorno virtual de instalación con los siguientes comandos: 
+
+Creación de entorno: python3 -m venv <myenvname> 
+
+Activar entorno: source  <myenvname>/bin/activate 
+
+Desactivar entorno: deactivate 
+
+Tras la creación del entorno, se han instalado las siguientes dependencias, que están indicados en el archivo requirements.txt: 
+
+Django==2.0 
+
+pycryptodome==3.6.6 
+
+djangorestframework==3.7.7 
+
+django-cors-headers==2.1.0 
+
+requests==2.18.4 
+
+django-filter==1.1.0 
+
+psycopg2-binary==2.8.4 
+
+django-rest-swagger==2.2.0 
+
+coverage==4.5.2 
+
+django-nose==1.4.6 
+
+jsonnet==0.12.1 
+
+django-heroku 
+
+gunicorn 
+
+django-allauth==0.43.0 
+
+django-import-export 
+
+selenium 
+
+Dichas dependencias se instalan mediante el comando pip install –r requirements.txt 
+
+Para poder desplegar localmente la aplicación, se debe crear una base de datos con anterioridad e inicializar el sistema como se haría en cualquier aplicación de decide. Para ello se deben de seguir los siguientes pasos: 
+
+Creación de la base de datos 
+
+En la aplicación usaremos un base de datos postgres. Para configurarla se deben seguir los siguientes pasos con las credenciales que desee introducir en la base de datos (recuerdelas para luego):	 
+
+	sudo su - postgres psql -c "create user decide with password 'decide'"  
+
+psql -c "create database decide owner decide" 
+
+Tras haber creado la base de datos, ahora se debe configurar la aplicación para que use la base de datos recién creada. Para ello se cambiará el archivo local_settings.py con los datos usados anteriormente como se indica: 
+
+DATABASES = {  
+
+'default': { 
+
+'ENGINE': 'django.db.backends.postgresql', 
+
+'NAME': 'postgres',  
+
+'USER': 'decide', 
+
+'PASSWORD': 'decide',  
+
+'HOST': '127.0.0.1',  
+
+'PORT': '5432', }} 
+
+Creación de superusuario e inicialización de la base de datos: 
+
+Primero migraremos los modelos a la base de datos. Para ello se ejecutarán los siguientes comandos: 
+
+	cd decide 
+
+	./manage.py makemigrations 
+
+	./manage.py migrate 
+
+Tras tener inicializada la base de datos se deberá crear un nuevo superusuario para tener permisos de administrador en la aplicación: 
+
+./manage.py createsuperuser 
+
+Deberá seguir las indicaciones de la consola para establecer los datos del usuario. Al terminar ya puede inicializar la aplicación 
+
+./manage.py runserver 
+
+Si desea probar la autenticación mediante GitHub, Google o Microsoft deberá acudir al siguiente enlace http://localhost:8000/admin, autenticarse con sus datos de superusuario y seguir los pasos indicados en el apartado Descripción del sistema. 
+
+ 
+
+Los entornos de despliegue usados son Docker como despliegue por contenedores, que se puede iniciar accediendo a la carpeta de Docker y ejecutando el comando docker-compose up, y Heroku como despliegue remoto, que se puede visitar en https://decide-penyagolosa.herokuapp.com/  
+
+El entorno de programación usado por todos los miembros del equipo es Visual Code y para entorno de gestión de código e integración con otros equipos hemos usado Git para gestión local de código, GitHub como plataforma de gestión de trabajo y almacenamiento de código, y GitHub Actions como herramienta de integración automática propia y con otros equipos. 
+
+En cuanto a nuestro entorno respecto a la organización del trabajo, se decidió realizar commits frecuentes siguiendo la siguiente plantilla: 
+
+<Tipo>: <Título> - <nº de issue> 
+
+ 
+
+<Cuerpo> 
+
+El Tipo indica que clase de commit sería (Feature, Test, Style, Fix, …) 
+
+El título es nombre descriptivo de la issue dónde se pueda reconocer facilmente. 
+
+El nº de issue es, como se indica, la id de la issue en la que se ha trabajado en ese commit. 
+
+El Cuerpo es una descripción detallada de los cambios realizados y el resultado de los mismos. 
+
+Para la creación y gestión de issues se utilizaba la propia herramienta de GitHub, en la que decidimos organizarla de forma que, cada vez que se creara una, tuviera detallados los siguientes atributos: 
+
+Cabecera: Tiene la estructura Titulo – Prioridad, siendo El titulo un nombre descriptivo y la prioridad un número en el rango de 1 a 5 siendo las issues con un 5 las de mayor prioridad. 
+
+Cuerpo: Se debe hacer una descripción detallada de qué se debe hacer (no cómo). En caso de ser una issue de bug, se debe indicar que error se ha producido y cómo 
+
+Asignación: Se asignará aquel o aquellos que se dediquen a resolver la issue. 
+
+Etiqueta: Se usarán las etiquetas para indicar el tipo de issue que es, ya sea documentation, bug, etc. 
+
+Proyecto: Se definirá el proyecto creado en nuestro repositorio, y se definirá el estado en el que se encuentra (ToDo, InProgress, Done). 
+
+Para la gestión de código con los otros equipos, decidimos realizar un fork desde el repositorio general hasta un repositorio de trabajo (uno por cada grupo). La gestión de ramas realizadas en los repositorios es la siguiente: 
+
+Repositorio general: 
+
+	Master: Rama principal en la que se encuentra el código depurado y listo para la entrega. 
+
+	Deploy: Rama desde Master en la que se encuentra el mismo contenido que Master pero 	con la configuración de despliegue. 
+
+	Develop: Rama desde Master en la que se integra todos los cambios realizados por el equipo 	y se depura el código 
+
+	Temporal: Rama desde Develop donde los equipos subirán sus cambios antes de 		introducirlos a Develop 
+
+Repositorio de Trabajo: 
+
+	Master: Rama principal forkeada desde el repositorio general 
+
+	<UVUS>-<Modulo>: Ramas desde Master en las que se los integrantes trabajarán y que más 	tarde, al implementar todo el código previsto, subirán a Master. 
+
+ 
+
+La herramienta usada para las reuniones, ya fueran generales o de equipo, se realizaban en Discord, en el cual se creó un servidor que se podía usar siempre que alguien estuviera trabajando. 
 
 # Ejercicio de propuesta de cambio
 Realice un cambie en la parte de administrador de censo para que el formato del archivo exportado o a importar tenga otros parámetros distintos a id,voting_id,voter_id
