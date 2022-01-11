@@ -124,12 +124,13 @@ debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las ve
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
 
 ### Conclusiones y trabajo futuro
-#Conclusiones
-*Proyecto
+# Conclusiones
+* Proyecto
 Tal como se nos ha indicado a lo largo de los cursos, trabajar con un proyecto que ha sido realizado por otros desarrolladores no es tarea fácil, ya que requiere del estudio a fondo de este, tanto de la implementación de los módulos que lo componen, como de la estructura que se le ha dado. Además de esto, antes de poder empezar a desarrollar los incrementos que componen el trabajo realizado por nuestro grupo, hemos tenido que realizar un estudio previo del propio framework, dado que para la mayoría de los miembros del equipo era la primera vez que se enfrentaban a Django o incluso al lenguaje en el que está desarrollado, Python. A pesar de esto, tras realizar este estudio previo, hemos sabido desenvolvernos en el entorno, tanto en las herramientas de desarrollo y framework, como en lo que se refiere a la parte de gestión de la integración de continua.
 
-*Módulo de Authenticación
+* Módulo de Authenticación
 En lo que se refiere al módulo en el que hemos trabajado, que se corresponde con la parte de autenticación en el sistema hemos realizado dos tipos de tareas distintas. Un censo de votación que e inicio de sesión con Github, Microsoft y Google. Lo único realmente complicado ha sido entender cómo integrar las librerías externas como allouth a la hora de hacer los inicios de sesión. Sin embargo, una vez que pudimos realizar el primer login, se pudo reutilizar el código para resto. 
-#Trabajo futuro
+
+# Trabajo futuro
 A continuación, vamos a proponer una posible que nos hemos planteado, pero no hemos podido implementar por cuestiones de tiempo:
-*Roles
+* Roles
