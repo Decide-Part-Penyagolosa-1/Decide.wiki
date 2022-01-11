@@ -143,4 +143,7 @@ En lo que se refiere al módulo en el que hemos trabajado, que se corresponde co
 
 # Trabajo futuro
 A continuación, vamos a proponer una posible que nos hemos planteado, pero no hemos podido implementar por cuestiones de tiempo:
+
 * Roles
+
+Se intentó que se puediese crear roles disntitos y asignar gente a esos roles, para luego asignar a todos los integrantes de ese rol asignarle un censo. Además que al logearte pudieses asignarte un rol. Al final este incremento se nos complicó y por problemas de tiempo tuvimos que desecharlo.
