@@ -79,7 +79,7 @@ A continuación, se enumeran explícitamente cuáles han sido los cambios que se
 
 
 
-### Visión global del proceso de desarrollo
+# Visión global del proceso de desarrollo
 En este apartado se dará una visión general del proceso que ha seguido enlazando con las herramientas que ha utilizado. 
 
 Destacar también que el equipo estaba estructurado en tres subdivisiones distintas en la que cada uno se encargaba de un módulo diferente de la aplicación, siendo independientes entre ellos.
