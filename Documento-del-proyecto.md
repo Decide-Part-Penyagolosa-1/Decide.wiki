@@ -106,11 +106,14 @@ La estructuración de ramas que hemos seguido ha sido la siguiente. En cada repo
 ### Entorno de desarrollo
 El entorno de desarrollo se ha instalado en una partición de Ubuntu Desktop 20.04. Se ha instalado la última versión de Python y se ha creado y accedido a un entorno virtual de instalación con los siguientes comandos: 
 
-- Creación de entorno: python3 -m venv <myenvname> 
+- Creación de entorno: 
+	python3 -m venv myenvname 
 
-- Activar entorno: source  <myenvname>/bin/activate 
+- Activar entorno: 
+	source myenvname/bin/activate 
 
-- Desactivar entorno: deactivate 
+- Desactivar entorno: 
+	deactivate 
 
 Tras la creación del entorno, se han instalado las siguientes dependencias, que están indicados en el archivo requirements.txt: 
 
@@ -146,7 +149,8 @@ Tras la creación del entorno, se han instalado las siguientes dependencias, que
 
   selenium 
 
-Dichas dependencias se instalan mediante el comando pip install –r requirements.txt 
+Dichas dependencias se instalan mediante el comando 
+	pip install –r requirements.txt 
 
 
 Para poder desplegar localmente la aplicación, se debe crear una base de datos con anterioridad e inicializar el sistema como se haría en cualquier aplicación de decide. Para ello se deben de seguir los siguientes pasos: 
@@ -155,45 +159,38 @@ Para poder desplegar localmente la aplicación, se debe crear una base de datos 
 
 En la aplicación usaremos un base de datos postgres. Para configurarla se deben seguir los siguientes pasos con las credenciales que desee introducir en la base de datos (recuerdelas para luego):	 
 
-	sudo su - postgres psql -c "create user decide with password 'decide'"  
-
-psql -c "create database decide owner decide" 
+	sudo su - postgres 
+	psql -c "create user decide with password 'decide'"  
+	psql -c "create database decide owner decide" 
 
 Tras haber creado la base de datos, ahora se debe configurar la aplicación para que use la base de datos recién creada. Para ello se cambiará el archivo local_settings.py con los datos usados anteriormente como se indica: 
 
-  DATABASES = {  
-
-    'default': { 
-
-    'ENGINE': 'django.db.backends.postgresql', 
-
-    'NAME': 'postgres',  
-
-    'USER': 'decide', 
-
-    'PASSWORD': 'decide',  
-
-    'HOST': '127.0.0.1',  
-
-    'PORT': '5432', }} 
+	DATABASES = {  
+		'default': { 
+		'ENGINE': 'django.db.backends.postgresql', 
+		'NAME': 'postgres',  
+		'USER': 'decide', 
+		'PASSWORD': 'decide',  
+		'HOST': '127.0.0.1',  
+		'PORT': '5432', }} 
 
 - Creación de superusuario e inicialización de la base de datos: 
 
 Primero migraremos los modelos a la base de datos. Para ello se ejecutarán los siguientes comandos: 
 
-  cd decide 
+	cd decide 
 
-  ./manage.py makemigrations 
+	./manage.py makemigrations 
 
-  ./manage.py migrate 
+	./manage.py migrate 
 
 Tras tener inicializada la base de datos se deberá crear un nuevo superusuario para tener permisos de administrador en la aplicación: 
 
-  ./manage.py createsuperuser 
+	./manage.py createsuperuser 
 
 Deberá seguir las indicaciones de la consola para establecer los datos del usuario. Al terminar ya puede inicializar la aplicación 
 
-  ./manage.py runserver 
+	./manage.py runserver 
 
 Si desea probar la autenticación mediante GitHub, Google o Microsoft deberá acudir al siguiente enlace http://localhost:8000/admin, autenticarse con sus datos de superusuario y seguir los pasos indicados en el apartado Descripción del sistema. 
 
@@ -205,9 +202,9 @@ El entorno de programación usado por todos los miembros del equipo es Visual Co
 
 En cuanto a nuestro entorno respecto a la organización del trabajo, se decidió realizar commits frecuentes siguiendo la siguiente plantilla: 
 
-  <Tipo>: <Título> - <nº de issue> 
+  Tipo: Título - nº de issue
 
-  <Cuerpo> 
+  Cuerpo 
 
   El Tipo indica que clase de commit sería (Feature, Test, Style, Fix, …) 
   El título es nombre descriptivo de la issue dónde se pueda reconocer facilmente. 
@@ -230,17 +227,17 @@ Para la gestión de código con los otros equipos, decidimos realizar un fork de
 
 	Master: Rama principal en la que se encuentra el código depurado y listo para la entrega. 
 
-	Deploy: Rama desde Master en la que se encuentra el mismo contenido que Master pero 	con la configuración de despliegue. 
+	Deploy: Rama desde Master en la que se encuentra el mismo contenido que Master pero con la configuración de despliegue. 
 
-	Develop: Rama desde Master en la que se integra todos los cambios realizados por el equipo 	y se depura el código 
+	Develop: Rama desde Master en la que se integra todos los cambios realizados por el equipo y se depura el código 
 
-	Temporal: Rama desde Develop donde los equipos subirán sus cambios antes de 		introducirlos a Develop 
+	Temporal: Rama desde Develop donde los equipos subirán sus cambios antes de introducirlos a Develop 
 
 - Repositorio de Trabajo: 
 
 	Master: Rama principal forkeada desde el repositorio general 
 
-	<UVUS>-<Modulo>: Ramas desde Master en las que se los integrantes trabajarán y que más 	tarde, al implementar todo el código previsto, subirán a Master. 
+	UVUS-Módulo: Ramas desde Master en las que se los integrantes trabajarán y que más tarde, al implementar todo el código previsto, subirán a Master. 
 
  
 La herramienta usada para las reuniones, ya fueran generales o de equipo, se realizaban en Discord, en el cual se creó un servidor que se podía usar siempre que alguien estuviera trabajando. 
