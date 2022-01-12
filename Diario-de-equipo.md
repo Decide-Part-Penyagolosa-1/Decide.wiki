@@ -20,9 +20,9 @@
 ## ACTA 2021-01
 * Asistentes: Gámez Larrad, Jesús, Rodríguez Gómez, Pablo, Grande Romero, José Antonio, Martín Avecilla, Mariano, Ștefan, Bogdan Marian.
 * Acuerdos tomados:
-  * Acuerdo 2021-02-01: Se decidió que funcionalidades van a tener el módulo.
-  * Acuerdo 2021-02-02: Se creó el repositorio de nuestro subgrupo haciendo un fork del repositorio global.
-  * Acuerdo 2021-02-03: Se realizó un reparto de la documentación inicial y configuración de GitHub.
+  * Acuerdo 2021-01-01: Se decidió que funcionalidades van a tener el módulo.
+  * Acuerdo 2021-01-02: Se creó el repositorio de nuestro subgrupo haciendo un fork del repositorio global.
+  * Acuerdo 2021-01-03: Se realizó un reparto de la documentación inicial y configuración de GitHub.
 
 ## ACTA 2021-02
 * Asistentes: Gámez Larrad, Jesús, Rodríguez Gómez, Pablo, Grande Romero, José Antonio, Martín Avecilla, Mariano, Ștefan, Bogdan Marian.
@@ -33,4 +33,4 @@
 ## ACTA 2021-03
 * Asistentes: Gámez Larrad, Jesús, Rodríguez Gómez, Pablo, Grande Romero, José Antonio, Martín Avecilla, Mariano, Ștefan.
 * Acuerdos tomados:
-  * Acuerdo 2021-02-02: Se hizo un reparto de la documentación del proyecto.
+  * Acuerdo 2021-03-01: Se hizo un reparto de la documentación del proyecto.
