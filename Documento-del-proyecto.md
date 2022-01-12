@@ -17,9 +17,9 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 
 ### Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
+* decide-part-penyagolosa-2(https://github.com/bencrealc/Decide): Modulo de votación y cabina
+* decide-part-penyagolosa-3(https://github.com/Penyagolosa-3/Decide): Módulo de Postprocesado y visualización
+
 
 ## Resumen ejecutivo
 Nuestro trabajo como equipo ha consistido en mejorar el sistema de Decide proporcionado por la asignatura a través de incrementos funcionales en los módulos de autenticación y censo. 
