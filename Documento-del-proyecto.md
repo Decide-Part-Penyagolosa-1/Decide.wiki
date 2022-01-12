@@ -117,22 +117,22 @@ El entorno de desarrollo se ha instalado en una partición de Ubuntu Desktop 20.
 
 Tras la creación del entorno, se han instalado las siguientes dependencias, que están indicados en el archivo requirements.txt: 
 
->   Django==2.0 
->   pycryptodome==3.6.6 
->   djangorestframework==3.7.7 
->   django-cors-headers==2.1.0 
->   requests==2.18.4 
->   django-filter==1.1.0 
->   psycopg2-binary==2.8.4 
->   django-rest-swagger==2.2.0 
->   coverage==4.5.2 
->   django-nose==1.4.6 
->   jsonnet==0.12.1 
->   django-heroku 
->   gunicorn 
->   django-allauth==0.43.0 
->   django-import-export 
->   selenium 
+	Django==2.0
+	pycryptodome==3.6.6
+	djangorestframework==3.7.7
+	django-cors-headers==2.1.0
+	requests==2.18.4
+	django-filter==1.1.0
+	psycopg2-binary==2.8.4
+	django-rest-swagger==2.2.0
+	coverage==4.5.2
+	django-nose==1.4.6
+	jsonnet==0.12.1
+	django-heroku
+	gunicorn
+	django-allauth==0.43.0
+	django-import-export
+	selenium
 
 Dichas dependencias se instalan mediante el comando 
 	pip install –r requirements.txt 
