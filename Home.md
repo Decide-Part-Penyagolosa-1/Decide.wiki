@@ -10,11 +10,11 @@
 | [Grande Romero, José Antonio](https://github.com/josgrarom) | 10 |
 | [Martín Avecilla, Mariano](https://github.com/marmarave) | 10 |
 | [Rodríguez Gómez, Pablo](https://github.com/pakote13rg) | 10 |
-| [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | [1-10] |
+
 
 ## Enlaces de interés:
-* [repositorio de código](https://github.com/Decide-Part-Penyagolosa) 
-* [repositorio del equipo](https://github.com/Decide-Part-Penyagolosa-1) 
-* [sistema desplegado](------------------) 
+* [repositorio de código general](https://github.com/Decide-Part-Penyagolosa) 
+* [repositorio del equipo de trabajo](https://github.com/Decide-Part-Penyagolosa-1) 
+* [sistema desplegado](https://decide-penyagolosa.herokuapp.com/) 
 * [diario de equipo](https://github.com/Decide-Part-Penyagolosa-1/Decide/wiki/Diario-de-equipo) 
 * [documento del proyecto](https://github.com/Decide-Part-Penyagolosa-1/Decide/wiki/Documento-del-proyecto) 
