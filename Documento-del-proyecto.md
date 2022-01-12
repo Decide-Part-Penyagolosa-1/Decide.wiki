@@ -106,15 +106,15 @@ La estructuración de ramas que hemos seguido ha sido la siguiente. En cada repo
 ### Entorno de desarrollo
 El entorno de desarrollo se ha instalado en una partición de Ubuntu Desktop 20.04. Se ha instalado la última versión de Python y se ha creado y accedido a un entorno virtual de instalación con los siguientes comandos: 
 
-- Creación de entorno: 
+  Creación de entorno: 
 
 	python3 -m venv myenvname 
 
-- Activar entorno: 
+  Activar entorno: 
 
 	source myenvname/bin/activate 
 
-- Desactivar entorno: 
+  Desactivar entorno: 
 
 	deactivate 
 
